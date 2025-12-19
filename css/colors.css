@@ -1,0 +1,17 @@
+:root {
+    /* Cores Principais */
+    --color-primary: #00B7B5;
+
+    /* Cor do fundo */
+
+    --color-background: #000000;
+
+    /*Tons neutros*/
+    --color-white: #fff;
+    --color-black: #000;
+
+     /* Feedback */
+  --color-success: #4caf50;
+  --color-warning: #ff9800;
+  --color-error: #f44336;
+}
